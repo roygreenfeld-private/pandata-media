@@ -8,18 +8,18 @@ Raw URL for any file: `https://raw.githubusercontent.com/roygreenfeld-private/pa
 ```bash
 git clone --depth 1 -b media https://github.com/roygreenfeld-private/pandata-media /home/claude/pandata-media
 cp /home/claude/pandata-media/scripts/* /home/claude/
-cp /home/claude/pandata-media/higgsfield/images/* /home/claude/
-mkdir -p /home/claude/ig/stories && cp /home/claude/pandata-media/higgsfield/images/pandata_curious_9x16.jpg /home/claude/ig/
+cp /home/claude/pandata-media/materials/higgsfield/images/* /home/claude/
+cp /home/claude/pandata-media/materials/brand/*.jpg /home/claude/
+mkdir -p /home/claude/ig/stories && cp /home/claude/pandata-media/materials/higgsfield/images/pandata_curious_9x16.jpg /home/claude/ig/
 cd /home/claude
 ```
 The tools expect to run from /home/claude (font path /home/claude/rubik.ttf).
 
 ## Layout
-See `README.md`; old-to-new names in `RENAMES.md`. Names: English, lowercase, hyphens, describing the content.
-- `buffer/schedule/` holds ONLY new, unpublished content (stories, reels, carousels, `queue.md`).
-- `stories/`, `reels/`, `carousels/` are the published history; dates in `PUBLISHED.md`. After publishing, run `scripts/archive_published.py` and add a line to `PUBLISHED.md`.
+- `schedule/` ONLY new, unpublished content: `reels/<name>/`, `carousels/<name>/`, `posts/<name>/`, `stories/<topic>/`, `queue.md`.
+- `history/` published content, same layout; dates in `history/PUBLISHED.md`. After publishing run `scripts/archive_published.py`.
+- `materials/higgsfield/{images,videos}`, `materials/elevenlabs/`, `materials/brand/`.
 - `archive/` is never scheduled. `*_c.mp4` files are broken.
-- `higgsfield/clips/`, `higgsfield/images/` Pandata assets. `elevenlabs/` narration.
 - `scripts/`:
   - `stories2.py` → `make2(src, out, tag, title_lines, body_lines, code_lines, footer, dark_bg, chips)` builds a story.
   - `ig.py` → `cover(src, crop_box, title_lines, number, out)` builds a reel cover.
@@ -37,6 +37,6 @@ See `README.md`; old-to-new names in `RENAMES.md`. Names: English, lowercase, hy
 - No episode numbers on screen. Story label: `הידעת? • <topic>`.
 
 ## Schedules
-Collaborators add items to `buffer/schedule/queue.md`. The owner schedules them (the nightly task does not read this file yet); do not schedule from this repo. This repo is public: no passwords, keys or private details.
+Collaborators add items to `schedule/queue.md`. The owner schedules them (the nightly task does not read this file yet); do not schedule from this repo. This repo is public: no passwords, keys or private details.
 
 Cadence: story 09:30, reel 13:00, story 21:00 (Asia/Jerusalem). Buffer free plan: max 10 scheduled posts.

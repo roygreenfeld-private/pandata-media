@@ -1,5 +1,5 @@
-# Archive
+# Archive (never scheduled)
 
-- `unverified/`: no publish record in Buffer; the owner should confirm.
+- `unverified/`: no publish record in Buffer.
 - `not-published/`: built and not published.
-- `old-versions/`: replaced or broken versions. Do not upload.
+- `old-versions/`: replaced or broken.

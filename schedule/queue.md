@@ -1,0 +1,20 @@
+# Upload queue
+
+One line per item under the matching heading. Paths are relative to `schedule/`.
+The owner schedules from here and puts `#` in front of a scheduled line.
+Lines starting with `#` or inside ``` are ignored. Captions and labels are written in Hebrew.
+
+Example (ignored):
+```
+reels/my-reel/ | 12000
+carousels/my-carousel/ | 2026-12-10 13:00
+stories/sql/my-story.jpg | <Hebrew label>
+```
+
+## Reels (folder | thumbnailOffset)
+
+## Carousels (folder | wanted date)
+
+## Posts (folder | wanted date)
+
+## Stories (file | label)

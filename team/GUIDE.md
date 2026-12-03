@@ -10,8 +10,8 @@
 
 ## Upload content
 1. `git pull`
-2. Put the file in `buffer/schedule/`: `stories/<topic>/` (1080x1920 JPG), `reels/` (9:16 MP4) or `carousels/<name>/`.
-3. Add a line to `buffer/schedule/queue.md`.
+2. Put the file in `schedule/`: `stories/<topic>/` (1080x1920 JPG), `reels/<name>/` (video.mp4, 9:16, plus cover.jpg and caption.md), `carousels/<name>/` or `posts/<name>/`.
+3. Add a line to `schedule/queue.md`.
 4. `git add`, `git commit`, `git push origin HEAD:main HEAD:media`.
 5. Tell the owner. He schedules it in Buffer. **The queue is not read automatically.**
 
@@ -26,4 +26,4 @@
 - Files over 25MB can't be uploaded through the GitHub website; use git (up to 100MB).
 
 ## Tools
-Clips and narration need your own Higgsfield and ElevenLabs accounts. Ready assets are in `higgsfield/`.
+Clips and narration need your own Higgsfield and ElevenLabs accounts. Ready assets are in `materials/`.

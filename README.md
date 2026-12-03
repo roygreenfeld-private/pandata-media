@@ -1,30 +1,31 @@
-# Pandata media (Instagram @haya___data)
+# Pandata (Instagram @haya___data)
 
-Always push to `main`, and push the same commit to `media` (Buffer links use it):
-`git push origin HEAD:main HEAD:media`
+A Hebrew account that explains data in simple terms, with the panda mascot Pandata.
+Goals: make data concrete and easy, help with job interviews, become a data knowledge hub.
 
-## Not published yet
+## Flow
+```mermaid
+flowchart LR
+  I[Idea] --> S[Script] --> M[Materials<br/>Higgsfield, ElevenLabs] --> B[Build<br/>scripts/] --> Q[schedule/ + queue.md]
+  Q -->|owner schedules| BF[Buffer] -->|publishes| IG[Instagram]
+  IG -->|archive script| H[history/]
+  IG --> R[Weekly report] --> I
+  N[Nightly check 23:07] --> BF
+```
+Content creation and the team queue are manual. A nightly task checks Buffer and fills free slots from the owner's project queue (it does not read `schedule/queue.md`). A weekly report runs on Sunday.
+
+## Folders
 | Folder | Contents |
 |---|---|
-| `buffer/schedule/` | New content only: `stories/`, `reels/`, `carousels/`, `queue.md` |
+| `schedule/` | New, unpublished content: reels, carousels, posts, stories |
+| `history/` | Published content, same layout, with `PUBLISHED.md` |
+| `materials/` | `higgsfield/` (images, videos), `elevenlabs/`, `brand/` |
+| `scripts/` | Build and archive tools |
+| `team/` | Collaborator guide, content ideas, missing files |
+| `archive/` | Unverified, unpublished and old versions |
 
-## History (published)
-| Folder | Contents |
-|---|---|
-| `stories/` | Published stories |
-| `reels/` | Published reels and covers |
-| `carousels/` | Published carousels |
-
-`PUBLISHED.md` lists publish dates. After publishing, move the item with `scripts/archive_published.py`.
-
-## Everything else
-| Folder | Contents |
-|---|---|
-| `higgsfield/`, `elevenlabs/` | Clips, images, narration |
-| `profile/` | Highlight covers |
-| `archive/` | `unverified/` (no publish record), `not-published/`, `old-versions/` |
-| `scripts/`, `team/` | Tools, collaborator guide |
-
+## Rules
+- Push to `main` and the same commit to `media` (Buffer links use it): `git push origin HEAD:main HEAD:media`
 - File names: English, lowercase, hyphens, describing the content.
-- Documentation is in English; published content is in Hebrew.
-- `RENAMES.md`: first renaming (old to new).
+- Documentation in English; published content in Hebrew.
+- The repo is public: no passwords or private details.
