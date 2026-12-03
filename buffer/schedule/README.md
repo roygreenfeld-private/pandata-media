@@ -1,4 +1,4 @@
-# Schedule: everything waiting to be published
+# Schedule: new content that has not been published yet
 
 1. Content creators upload here: `stories/<topic>/`, `reels/` or `carousels/<name>/`.
 2. Add one line to `queue.md`.
@@ -10,6 +10,6 @@
 |---|---|
 | `schedule/stories/<topic>/` | `stories/<topic>/` |
 | `schedule/reels/` | `reels/` |
-| `schedule/carousels/<name>/` | `posts/<name>/` |
+| `schedule/carousels/<name>/` | `carousels/<name>/` |
 
-Moving is manual. Never move a file while Buffer still has a pending post that links to it.
+Then add a line to `PUBLISHED.md`. Moving is manual. Never move a file while Buffer still has a pending post that links to it.

@@ -1,7 +1,5 @@
-# Stories (1080x1920)
+# Published stories (history)
 
-- One folder per topic: `sql/`, `database/`, `python/`, `excel/`, `tools/`, `general/`.
-- `do-not-schedule/`: old stories with episode numbers.
-- `highlight-covers/`: profile highlight covers.
-- `d2, d3, d5, d6, p4, t4` in this folder: temporary copies that Buffer links to. Delete after those posts are published or cancelled.
-- New stories go to `buffer/schedule/stories/` first.
+One folder per topic. New stories go to `buffer/schedule/stories/`.
+
+The files `d2, d3, d5, d6, p4, t4.jpg` in this folder are NOT published: they are temporary copies that pending Buffer posts link to. The real files are in `buffer/schedule/stories/`. Delete each copy once its post is published or cancelled.

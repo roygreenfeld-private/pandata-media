@@ -1,1 +1,3 @@
-# Upload reels waiting to be published here
+# Reels not published yet
+
+Upload ready MP4 files here. `drafts/`: narration scripts for reels not built yet.

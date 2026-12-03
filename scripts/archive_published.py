@@ -3,7 +3,7 @@
 Usage (from the repo root): python3 scripts/archive_published.py buffer/schedule/<path> [...]"""
 import os, subprocess, sys
 
-DEST = {'stories': 'stories', 'reels': 'reels', 'carousels': 'posts'}
+DEST = {'stories': 'stories', 'reels': 'reels', 'carousels': 'carousels'}
 
 for src in sys.argv[1:]:
     parts = os.path.normpath(src).split(os.sep)

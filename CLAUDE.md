@@ -16,9 +16,10 @@ The tools expect to run from /home/claude (font path /home/claude/rubik.ttf).
 
 ## Layout
 See `README.md`; old-to-new names in `RENAMES.md`. Names: English, lowercase, hyphens, describing the content.
-- `posts/` feed posts and carousels. `stories/<topic>/` story images 1080x1920; `stories/highlight-covers/`.
-- `reels/` final reels and `reels/covers/`. Everything in `reels/old-do-not-upload/` (and any `*_c.mp4`) is broken: never schedule.
-- `higgsfield/clips/`, `higgsfield/images/` Pandata assets. `elevenlabs/` narration. `buffer/schedule/` everything waiting to be published (stories, reels, carousels, `queue.md`); after publishing run `scripts/archive_published.py`.
+- `buffer/schedule/` holds ONLY new, unpublished content (stories, reels, carousels, `queue.md`).
+- `stories/`, `reels/`, `carousels/` are the published history; dates in `PUBLISHED.md`. After publishing, run `scripts/archive_published.py` and add a line to `PUBLISHED.md`.
+- `archive/` is never scheduled. `*_c.mp4` files are broken.
+- `higgsfield/clips/`, `higgsfield/images/` Pandata assets. `elevenlabs/` narration. 
 - `scripts/`:
   - `stories2.py` → `make2(src, out, tag, title_lines, body_lines, code_lines, footer, dark_bg, chips)` builds a story.
   - `ig.py` → `cover(src, crop_box, title_lines, number, out)` builds a reel cover.

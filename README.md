@@ -3,17 +3,28 @@
 Always push to `main`, and push the same commit to `media` (Buffer links use it):
 `git push origin HEAD:main HEAD:media`
 
+## Not published yet
 | Folder | Contents |
 |---|---|
-| `buffer/` | `schedule/` = everything waiting to be published; published captions |
-| `posts/` | Published feed posts and carousels |
-| `stories/` | Published stories by topic, highlight covers |
-| `reels/` | Reels, covers, narration scripts |
-| `higgsfield/` | Pandata clips and images |
-| `elevenlabs/` | Narration audio |
-| `scripts/` | Build and archive scripts |
-| `team/` | Collaborator guide, content ideas, missing files |
+| `buffer/schedule/` | New content only: `stories/`, `reels/`, `carousels/`, `queue.md` |
+
+## History (published)
+| Folder | Contents |
+|---|---|
+| `stories/` | Published stories |
+| `reels/` | Published reels and covers |
+| `carousels/` | Published carousels |
+
+`PUBLISHED.md` lists publish dates. After publishing, move the item with `scripts/archive_published.py`.
+
+## Everything else
+| Folder | Contents |
+|---|---|
+| `higgsfield/`, `elevenlabs/` | Clips, images, narration |
+| `profile/` | Highlight covers |
+| `archive/` | `unverified/` (no publish record), `not-published/`, `old-versions/` |
+| `scripts/`, `team/` | Tools, collaborator guide |
 
 - File names: English, lowercase, hyphens, describing the content.
-- Repo documentation is in English; published content (captions, narration, on-screen text) is in Hebrew.
-- `RENAMES.md`: old name to new name.
+- Documentation is in English; published content is in Hebrew.
+- `RENAMES.md`: first renaming (old to new).
