@@ -5,8 +5,8 @@
 
 דוגמה (לא נלקחת):
 ```
-stories/my_story.jpg | טיפ SQL: HAVING
-reels/my_reel.mp4 | 12000 | כיתוב מלא, ⏎ לירידת שורה
+stories/sql/my-story.jpg | טיפ SQL: HAVING
+reels/my-reel.mp4 | 12000 | כיתוב מלא, ⏎ לירידת שורה
 ```
 
 ## סטוריז (קובץ | תווית)

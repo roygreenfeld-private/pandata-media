@@ -27,7 +27,7 @@ def cover(src, box, lines, num, out, fill=None):
     c.convert('RGB').save(out,quality=92); return c
 if __name__=='__main__':
     covers=[
-     ('r1_frame.png',(0,0,720,1280),['פנדה','שמדברת על דאטה?'],1,'ig/cover1_intro.jpg'),
+     ('pandata_surprised_closeup.png',(0,0,720,1280),['פנדה','שמדברת על דאטה?'],1,'ig/cover1_intro.jpg'),
      ('cover_roles_9x16.jpg',(0,1180,1080,1920),['Engineer, Analyst','או Scientist?'],2,'ig/cover2_roles.jpg'),
      ('cover_dashboard_9x16.png',(0,1100,1080,1920),['מה זה','דשבורד?'],3,'ig/cover3_dashboard.jpg'),
      ('cover_database_9x16.png',(0,1080,1080,1920),['מה זה','בסיס נתונים?'],4,'ig/cover4_database.jpg')]

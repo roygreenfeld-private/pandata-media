@@ -6,19 +6,19 @@ Raw URL for any file: `https://raw.githubusercontent.com/roygreenfeld-private/pa
 ## Setup in a fresh session
 ```bash
 git clone --depth 1 -b media https://github.com/roygreenfeld-private/pandata-media /home/claude/pandata-media
-cp /home/claude/pandata-media/tools/* /home/claude/
-cp /home/claude/pandata-media/assets/images/* /home/claude/
-mkdir -p /home/claude/ig/stories && cp /home/claude/pandata-media/assets/images/pandata_curious_9x16.jpg /home/claude/ig/
+cp /home/claude/pandata-media/scripts/* /home/claude/
+cp /home/claude/pandata-media/higgsfield/images/* /home/claude/
+mkdir -p /home/claude/ig/stories && cp /home/claude/pandata-media/higgsfield/images/pandata_curious_9x16.jpg /home/claude/ig/
 cd /home/claude
 ```
 The tools expect to run from /home/claude (font path /home/claude/rubik.ttf).
 
 ## Layout
-- `reels/` final reels. Old `*_c.mp4` files are broken (appended cover frame, 8-bit noisy audio): never schedule them.
-- `team/` guide, content ideas and upload queue for collaborators. Start with `team/GUIDE.md`.
-- `stories/` story images 1080x1920. `covers/` reel covers. `highlights/` profile highlight covers.
-- `assets/images/` Pandata stills for backgrounds. `assets/clips/` Pandata video clips (intro/outro/reactions/topic clips).
-- `tools/` scripts:
+See `README.md`; old-to-new names in `RENAMES.md`. Names: English, lowercase, hyphens, describing the content.
+- `posts/` feed posts and carousels. `stories/<topic>/` story images 1080x1920; `stories/highlight-covers/`.
+- `reels/` final reels and `reels/covers/`. Everything in `reels/old-do-not-upload/` (and any `*_c.mp4`) is broken: never schedule.
+- `higgsfield/clips/`, `higgsfield/images/` Pandata assets. `elevenlabs/` narration. `buffer/queue.md` team upload queue.
+- `scripts/`:
   - `stories2.py` → `make2(src, out, tag, title_lines, body_lines, code_lines, footer, dark_bg, chips)` builds a story.
   - `ig.py` → `cover(src, crop_box, title_lines, number, out)` builds a reel cover.
   - `reelkit.py spec.json` builds a reel (intro clip → graphics with captions → outro clip). Do not use `add_cover`: it converts the narration to 8-bit and adds noise.
@@ -35,6 +35,6 @@ The tools expect to run from /home/claude (font path /home/claude/rubik.ttf).
 - No episode numbers on screen. Story label: `הידעת? • <topic>`.
 
 ## Schedules
-Collaborators add items to `team/queue.md`. The owner schedules them (the nightly task does not read this file yet); do not schedule from this repo. This repo is public: no passwords, keys or private details.
+Collaborators add items to `buffer/queue.md`. The owner schedules them (the nightly task does not read this file yet); do not schedule from this repo. This repo is public: no passwords, keys or private details.
 
 Cadence: story 09:30, reel 13:00, story 21:00 (Asia/Jerusalem). Buffer free plan: max 10 scheduled posts.
