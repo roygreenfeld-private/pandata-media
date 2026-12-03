@@ -1,6 +1,6 @@
 # Pandata: הקבצים של "הידעת" (@haya___data)
 
-ענף העבודה: `media`.
+תמיד דוחפים ל-`main`, ואת אותו commit גם ל-`media` (הקישורים של Buffer): `git push origin HEAD:main HEAD:media`
 
 | תיקייה | מה יש בה |
 |---|---|

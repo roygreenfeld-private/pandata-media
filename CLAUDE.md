@@ -1,6 +1,7 @@
 # Pandata media repo (Instagram @haya___data)
 
-Hebrew Instagram account that explains data with the panda mascot Pandata (פנדאטה). Work on branch `media`.
+Hebrew Instagram account that explains data with the panda mascot Pandata (פנדאטה). Always push to `main` (owner's rule), and push the same commit to `media`: Buffer and the nightly task use `media` links.
+`git push origin HEAD:main HEAD:media`
 Raw URL for any file: `https://raw.githubusercontent.com/roygreenfeld-private/pandata-media/media/<path>`
 
 ## Setup in a fresh session

@@ -4,15 +4,15 @@
 
 ## פעם ראשונה
 1. מקבלים הזמנה לריפו ומאשרים.
-2. `git clone -b media https://github.com/roygreenfeld-private/pandata-media`
-3. עובדים רק בענף `media`. מי שעובד עם Claude Code: הוא קורא את `CLAUDE.md` לבד.
+2. `git clone https://github.com/roygreenfeld-private/pandata-media`
+3. עובדים בענף `main`. מי שעובד עם Claude Code: הוא קורא את `CLAUDE.md` לבד.
 4. קוראים את `team/CONTENT.md`.
 
 ## להעלות סטורי או רילס
 1. `git pull`
 2. שמים את הקובץ ב-`stories/<נושא>/` (תמונה 1080x1920, JPG) או ב-`reels/` (MP4, 9:16).
 3. מוסיפים שורה ל-`buffer/queue.md` לפי הדוגמה שם.
-4. `git add`, `git commit`, `git push`.
+4. `git add`, `git commit`, `git push origin HEAD:main HEAD:media`.
 
 אחרי ה-push מודיעים לבעל החשבון, והוא מתזמן ב-Buffer. **כרגע התור לא נקרא אוטומטית.**
 
