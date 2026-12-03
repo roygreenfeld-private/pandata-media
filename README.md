@@ -21,6 +21,7 @@ Content creation and the team queue are manual. A nightly task checks Buffer and
 | `history/` | Published content, same layout, with `PUBLISHED.md` |
 | `materials/` | `higgsfield/` (images, videos), `elevenlabs/`, `brand/` |
 | `scripts/` | Build and archive tools |
+| `skills/` | Claude skills to install (ZIP), see `skills/README.md` |
 | `team/` | Collaborator guide, content ideas, missing files |
 | `archive/` | Unverified, unpublished and old versions |
 
