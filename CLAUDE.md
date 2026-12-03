@@ -19,7 +19,7 @@ See `README.md`; old-to-new names in `RENAMES.md`. Names: English, lowercase, hy
 - `buffer/schedule/` holds ONLY new, unpublished content (stories, reels, carousels, `queue.md`).
 - `stories/`, `reels/`, `carousels/` are the published history; dates in `PUBLISHED.md`. After publishing, run `scripts/archive_published.py` and add a line to `PUBLISHED.md`.
 - `archive/` is never scheduled. `*_c.mp4` files are broken.
-- `higgsfield/clips/`, `higgsfield/images/` Pandata assets. `elevenlabs/` narration. 
+- `higgsfield/clips/`, `higgsfield/images/` Pandata assets. `elevenlabs/` narration.
 - `scripts/`:
   - `stories2.py` → `make2(src, out, tag, title_lines, body_lines, code_lines, footer, dark_bg, chips)` builds a story.
   - `ig.py` → `cover(src, crop_box, title_lines, number, out)` builds a reel cover.
