@@ -23,5 +23,6 @@ Paths are relative to `history/`.
 | 12-02 | story | `stories/database/warehouse-vs-lake.jpg` |
 | 12-02 | reel | `reels/which-database-for-which-app/` |
 | 12-03 | story | `stories/excel/xlookup.jpg` |
+| before 12-03 (confirmed by owner, date not verified) | story | `stories/database/check-constraint.jpg` |
 
 Reels 5, 6 and 7 were published with fixed audio; the repo holds the earlier files.
