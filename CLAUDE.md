@@ -35,6 +35,6 @@ The tools expect to run from /home/claude (font path /home/claude/rubik.ttf).
 - No episode numbers on screen. Story label: `הידעת? • <topic>`.
 
 ## Schedules
-Collaborators add items to `team/queue.md`. The owner's nightly task schedules them; do not schedule from this repo. This repo is public: no passwords, keys or private details.
+Collaborators add items to `team/queue.md`. The owner schedules them (the nightly task does not read this file yet); do not schedule from this repo. This repo is public: no passwords, keys or private details.
 
 Cadence: story 09:30, reel 13:00, story 21:00 (Asia/Jerusalem). Buffer free plan: max 10 scheduled posts.
