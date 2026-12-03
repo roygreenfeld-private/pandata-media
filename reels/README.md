@@ -1,5 +1,6 @@
-# רילסים
+# Reels
 
-- `covers/`: תמונות כריכה.
-- `old-do-not-upload/`: גרסאות ישנות ותקולות.
-- שימו לב: הקבצים כאן שקטים (בערך ‎-23 LUFS). לפני העלאה מנרמלים ל-‎-14 עד ‎-16 LUFS.
+- `covers/`: cover images. `scripts/`: Hebrew narration scripts.
+- `old-do-not-upload/`: old broken versions.
+- The files here are quiet (about -23 LUFS). Normalize to -14 to -16 LUFS before any upload.
+- New reels go to `buffer/schedule/reels/` first.

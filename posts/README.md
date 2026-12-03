@@ -1,3 +1,4 @@
-# פוסטים בפיד
+# Feed posts
 
-תיקייה לכל קרוסלה, שקפים ממוספרים לפי הסדר. `source/` = קבצי המקור של העיצוב.
+One folder per carousel, slides numbered in order. `source/` holds design sources.
+New carousels go to `buffer/schedule/carousels/` first.

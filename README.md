@@ -1,17 +1,19 @@
-# Pandata: הקבצים של "הידעת" (@haya___data)
+# Pandata media (Instagram @haya___data)
 
-תמיד דוחפים ל-`main`, ואת אותו commit גם ל-`media` (הקישורים של Buffer): `git push origin HEAD:main HEAD:media`
+Always push to `main`, and push the same commit to `media` (Buffer links use it):
+`git push origin HEAD:main HEAD:media`
 
-| תיקייה | מה יש בה |
+| Folder | Contents |
 |---|---|
-| `posts/` | פוסטים וקרוסלות לפיד |
-| `stories/` | סטוריז לפי נושא, וכריכות היילייטס |
-| `reels/` | רילסים וכריכות |
-| `higgsfield/` | קליפים ותמונות של Pandata |
-| `elevenlabs/` | קריינות |
-| `buffer/` | תור ההעלאה ולוח הזמנים |
-| `scripts/` | סקריפטים לבניית התוכן |
-| `team/` | מדריך לשותף ורעיונות לתוכן |
+| `buffer/` | `schedule/` = everything waiting to be published; published captions |
+| `posts/` | Published feed posts and carousels |
+| `stories/` | Published stories by topic, highlight covers |
+| `reels/` | Reels, covers, narration scripts |
+| `higgsfield/` | Pandata clips and images |
+| `elevenlabs/` | Narration audio |
+| `scripts/` | Build and archive scripts |
+| `team/` | Collaborator guide, content ideas, missing files |
 
-- שמות קבצים: אנגלית, אותיות קטנות, מקפים, לפי התוכן (`stories/sql/where-vs-having.jpg`).
-- `RENAMES.md`: איזה שם ישן הפך לאיזה חדש.
+- File names: English, lowercase, hyphens, describing the content.
+- Repo documentation is in English; published content (captions, narration, on-screen text) is in Hebrew.
+- `RENAMES.md`: old name to new name.

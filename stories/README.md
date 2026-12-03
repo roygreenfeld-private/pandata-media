@@ -1,6 +1,7 @@
-# סטוריז (1080x1920)
+# Stories (1080x1920)
 
-- תיקייה לפי נושא: `sql/`, `python/`, `excel/`, `database/`, `tools/`, `general/`.
-- `do-not-schedule/`: סטוריז ישנים עם מספר פרק.
-- `highlight-covers/`: כריכות להיילייטס.
-- `d2, d3, d5, d6, p4, t4` בתיקייה הראשית: עותקים זמניים ש-Buffer מפנה אליהם. מוחקים אחרי שהפוסטים עלו או בוטלו.
+- One folder per topic: `sql/`, `database/`, `python/`, `excel/`, `tools/`, `general/`.
+- `do-not-schedule/`: old stories with episode numbers.
+- `highlight-covers/`: profile highlight covers.
+- `d2, d3, d5, d6, p4, t4` in this folder: temporary copies that Buffer links to. Delete after those posts are published or cancelled.
+- New stories go to `buffer/schedule/stories/` first.

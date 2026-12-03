@@ -1,21 +1,21 @@
-# שמות ישנים וחדשים (03.12.2026)
+# Old and new names (2026-12-03)
 
-| ישן | חדש |
+| Old | New |
 |---|---|
 | `stories/d1.jpg` | `stories/sql/join-double-sum.jpg` |
-| `stories/d2.jpg` | `stories/sql/rank-without-group-by.jpg` |
-| `stories/d3.jpg` | `stories/sql/lag-previous-month.jpg` |
+| `stories/d2.jpg` | `buffer/schedule/stories/sql/rank-without-group-by.jpg` |
+| `stories/d3.jpg` | `buffer/schedule/stories/sql/lag-previous-month.jpg` |
 | `stories/d4.jpg` | `stories/sql/with-cte.jpg` |
-| `stories/d5.jpg` | `stories/sql/offset-fetch-pagination.jpg` |
+| `stories/d5.jpg` | `buffer/schedule/stories/sql/offset-fetch-pagination.jpg` |
 | `stories/p1.jpg` | `stories/sql/null-equals-null.jpg` |
 | `stories/t1.jpg` | `stories/sql/where-vs-having.jpg` |
 | `stories/t2.jpg` | `stories/sql/three-count-types.jpg` |
-| `stories/t4.jpg` | `stories/sql/union-vs-union-all.jpg` |
-| `stories/d6.jpg` | `stories/database/check-constraint.jpg` |
+| `stories/t4.jpg` | `buffer/schedule/stories/sql/union-vs-union-all.jpg` |
+| `stories/d6.jpg` | `buffer/schedule/stories/database/check-constraint.jpg` |
 | `stories/k4.jpg` | `stories/database/warehouse-vs-lake.jpg` |
 | `stories/k1.jpg` | `stories/python/pandas-missing-values.jpg` |
 | `stories/t3.jpg` | `stories/excel/xlookup.jpg` |
-| `stories/p4.jpg` | `stories/excel/date-is-a-number.jpg` |
+| `stories/p4.jpg` | `buffer/schedule/stories/excel/date-is-a-number.jpg` |
 | `stories/k2.jpg` | `stories/tools/what-is-airflow.jpg` |
 | `stories/k3.jpg` | `stories/tools/what-is-spark.jpg` |
 | `stories/dag1.jpg` | `stories/tools/what-is-dag.jpg` |
@@ -103,7 +103,7 @@
 | `assets/images/cover_database_9x16.png` | `higgsfield/images/cover_database_9x16.png` |
 | `assets/audio/pandata_reel09_likes_vo.wav` | `elevenlabs/narration-500k-likes.wav` |
 | `assets/audio/pandata_reel09_likes_vo_raw.mp3` | `elevenlabs/narration-500k-likes-raw.mp3` |
-| `team/queue.md` | `buffer/queue.md` |
+| `team/queue.md` | `buffer/schedule/queue.md` |
 | `tools/ig.py` | `scripts/ig.py` |
 | `tools/reel5.py` | `scripts/reel5.py` |
 | `tools/captions.py` | `scripts/captions.py` |

@@ -1,6 +1,6 @@
 # Pandata media repo (Instagram @haya___data)
 
-Hebrew Instagram account that explains data with the panda mascot Pandata (פנדאטה). Always push to `main` (owner's rule), and push the same commit to `media`: Buffer and the nightly task use `media` links.
+Hebrew Instagram account that explains data with the panda mascot Pandata (פנדאטה). Repo documentation is written in English; published content is in Hebrew. Always push to `main` (owner's rule), and push the same commit to `media`: Buffer and the nightly task use `media` links.
 `git push origin HEAD:main HEAD:media`
 Raw URL for any file: `https://raw.githubusercontent.com/roygreenfeld-private/pandata-media/media/<path>`
 
@@ -18,7 +18,7 @@ The tools expect to run from /home/claude (font path /home/claude/rubik.ttf).
 See `README.md`; old-to-new names in `RENAMES.md`. Names: English, lowercase, hyphens, describing the content.
 - `posts/` feed posts and carousels. `stories/<topic>/` story images 1080x1920; `stories/highlight-covers/`.
 - `reels/` final reels and `reels/covers/`. Everything in `reels/old-do-not-upload/` (and any `*_c.mp4`) is broken: never schedule.
-- `higgsfield/clips/`, `higgsfield/images/` Pandata assets. `elevenlabs/` narration. `buffer/queue.md` team upload queue.
+- `higgsfield/clips/`, `higgsfield/images/` Pandata assets. `elevenlabs/` narration. `buffer/schedule/` everything waiting to be published (stories, reels, carousels, `queue.md`); after publishing run `scripts/archive_published.py`.
 - `scripts/`:
   - `stories2.py` → `make2(src, out, tag, title_lines, body_lines, code_lines, footer, dark_bg, chips)` builds a story.
   - `ig.py` → `cover(src, crop_box, title_lines, number, out)` builds a reel cover.
@@ -36,6 +36,6 @@ See `README.md`; old-to-new names in `RENAMES.md`. Names: English, lowercase, hy
 - No episode numbers on screen. Story label: `הידעת? • <topic>`.
 
 ## Schedules
-Collaborators add items to `buffer/queue.md`. The owner schedules them (the nightly task does not read this file yet); do not schedule from this repo. This repo is public: no passwords, keys or private details.
+Collaborators add items to `buffer/schedule/queue.md`. The owner schedules them (the nightly task does not read this file yet); do not schedule from this repo. This repo is public: no passwords, keys or private details.
 
 Cadence: story 09:30, reel 13:00, story 21:00 (Asia/Jerusalem). Buffer free plan: max 10 scheduled posts.

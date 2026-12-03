@@ -1,30 +1,29 @@
-# מדריך לשותף: איך מעלים תוכן
+# Collaborator guide
 
-"הידעת" (@haya___data) מסביר דאטה בעברית עם הפנדה פנדאטה.
+"הידעת" (@haya___data) explains data in Hebrew with the panda mascot Pandata.
 
-## פעם ראשונה
-1. מקבלים הזמנה לריפו ומאשרים.
+## First time
+1. Accept the repository invitation.
 2. `git clone https://github.com/roygreenfeld-private/pandata-media`
-3. עובדים בענף `main`. מי שעובד עם Claude Code: הוא קורא את `CLAUDE.md` לבד.
-4. קוראים את `team/CONTENT.md`.
+3. Work on `main`. With Claude Code, `CLAUDE.md` is read automatically.
+4. Read `team/CONTENT.md`.
 
-## להעלות סטורי או רילס
+## Upload content
 1. `git pull`
-2. שמים את הקובץ ב-`stories/<נושא>/` (תמונה 1080x1920, JPG) או ב-`reels/` (MP4, 9:16).
-3. מוסיפים שורה ל-`buffer/queue.md` לפי הדוגמה שם.
+2. Put the file in `buffer/schedule/`: `stories/<topic>/` (1080x1920 JPG), `reels/` (9:16 MP4) or `carousels/<name>/`.
+3. Add a line to `buffer/schedule/queue.md`.
 4. `git add`, `git commit`, `git push origin HEAD:main HEAD:media`.
+5. Tell the owner. He schedules it in Buffer. **The queue is not read automatically.**
 
-אחרי ה-push מודיעים לבעל החשבון, והוא מתזמן ב-Buffer. **כרגע התור לא נקרא אוטומטית.**
+## Before pushing
+- [ ] Facts and code checked against a source.
+- [ ] Reel: caption, thumbnailOffset, loudness -14 to -16 LUFS.
+- [ ] English file name describing the content, with hyphens, no `_c` suffix.
+- [ ] No passwords or private details (the repo is public).
 
-## לפני push
-- [ ] העובדות והקוד נבדקו מול מקור.
-- [ ] רילס: כיתוב, thumbnailOffset, עוצמה בין ‎-14 ל-‎-16 LUFS.
-- [ ] שם קובץ באנגלית שמתאר את התוכן, עם מקפים, בלי `_c` בסוף.
-- [ ] אין בקובץ סיסמאות או פרטים פרטיים (הריפו ציבורי).
+## Don't
+- Don't rename or delete existing files; Buffer may link to them.
+- Files over 25MB can't be uploaded through the GitHub website; use git (up to 100MB).
 
-## לא עושים
-- לא מוחקים ולא משנים שם לקובץ קיים (Buffer נשען עליו).
-- קובץ מעל 25MB לא עולה דרך אתר GitHub; מעלים עם git (עד 100MB).
-
-## כלים
-ליצירת קליפים וקריינות צריך חשבונות Higgsfield ו-ElevenLabs משלך. תמונות וקליפים מוכנים נמצאים ב-`higgsfield/`.
+## Tools
+Clips and narration need your own Higgsfield and ElevenLabs accounts. Ready assets are in `higgsfield/`.

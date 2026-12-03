@@ -1,3 +1,3 @@
 # Higgsfield
 
-`clips/` קליפים של Pandata (פתיחה, סיום, תגובות, נושאים). `images/` תמונות רקע ודף הדמות.
+`clips/`: Pandata clips (intros, outros, reactions, topics). `images/`: backgrounds and the character sheet.
