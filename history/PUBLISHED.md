@@ -24,6 +24,7 @@ Paths are relative to `history/`.
 | 12-02 | reel | `reels/which-database-for-which-app/` |
 | 12-03 | story | `stories/excel/xlookup.jpg` |
 | 12-03 | story | `stories/sql/offset-fetch-pagination.jpg` |
+| 12-04 | story | `stories/excel/date-is-a-number.jpg` |
 | before 12-03 (confirmed by owner, date not verified) | story | `stories/database/check-constraint.jpg` |
 
 Reels 5, 6 and 7 were published with fixed audio; the repo holds the earlier files.
