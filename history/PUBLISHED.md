@@ -28,3 +28,4 @@ Paths are relative to `history/`.
 | before 12-03 (confirmed by owner, date not verified) | story | `stories/database/check-constraint.jpg` |
 
 Reels 5, 6 and 7 were published with fixed audio; the repo holds the earlier files.
+| 12-05 | story (manual) | `stories/python/pandas-value-counts.jpg` |
