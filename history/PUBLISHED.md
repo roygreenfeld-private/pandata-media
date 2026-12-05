@@ -29,3 +29,4 @@ Paths are relative to `history/`.
 
 Reels 5, 6 and 7 were published with fixed audio; the repo holds the earlier files.
 | 12-05 | story (manual) | `stories/python/pandas-value-counts.jpg` |
+| 12-05 | carousel | `carousels/what-is-json/` |
