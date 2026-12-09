@@ -12,6 +12,7 @@ stories/sql/my-story.jpg | <Hebrew label>
 ```
 
 ## Reels (folder | thumbnailOffset)
+reels/databricks-in-90s/ | 29500
 
 ## Carousels (folder | wanted date)
 
