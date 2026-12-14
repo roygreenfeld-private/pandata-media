@@ -15,8 +15,8 @@ stories/sql/my-story.jpg | <Hebrew label>
 reels/databricks-in-90s/ | 29500
 
 ## Carousels (folder | wanted date)
+carousels/sql-interview-sites/ | 
 
 ## Posts (folder | wanted date)
 
 ## Stories (file | label)
-carousels/sql-interview-sites/
