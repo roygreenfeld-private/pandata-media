@@ -16,6 +16,7 @@ reels/databricks-in-90s/ | 29500
 
 ## Carousels (folder | wanted date)
 carousels/sql-interview-sites/ | 
+carousels/meta-views-drop/ | 
 
 ## Posts (folder | wanted date)
 
