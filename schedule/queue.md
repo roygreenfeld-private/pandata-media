@@ -22,3 +22,4 @@ carousels/amazon-revenue-gap/ |
 ## Posts (folder | wanted date)
 
 ## Stories (file | label)
+stories/interviews/amazon-interview.mp4 | שאלה מראיון עבודה באמזון • הפוסט עולה היום ב־21:00
