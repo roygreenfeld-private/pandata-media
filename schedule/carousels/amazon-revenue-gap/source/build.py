@@ -78,7 +78,7 @@ def frame(n, title, text, end):
 
 def slides():
     yield frame(1,
-        '<span>שאלה לתפקיד <bdi>Senior BI</bdi></span>',
+        '<span>שאלה מראיון עבודה באמזון</span>',
         """<div class="hook">לאן נעלמו<br><span>חצי מיליון</span><br>דולר?</div>
         <p>שני דוחות מראים<br>הכנסות שונות.<br>למי תאמינו?</p>""",
         '<span>החליקו לשאלה <bdi>←</bdi></span><div class="barcode" aria-hidden="true"></div>')

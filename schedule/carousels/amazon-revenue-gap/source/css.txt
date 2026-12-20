@@ -38,7 +38,7 @@ section span{color:var(--green);font-weight:820}
 .s1 .tape svg{width:90px}
 .s1 header,.s1 section,.s1 footer{right:100px;left:347px}
 .s1 header{display:flex;flex-direction:column;align-items:center;gap:27px;top:89px;
- font-size:55px;letter-spacing:-1.3px;font-weight:840;line-height:69.3px;white-space:nowrap;padding-bottom:37px}
+ font-size:49px;letter-spacing:-1.3px;font-weight:840;line-height:69.3px;white-space:nowrap;padding-bottom:37px}
 .s1 .amazon{width:531px}
 .s1 figure{width:380px;top:757px;left:72px;transform:translateY(-50%) rotate(-5deg)}
 .s1 main{width:466px;right:99px;top:758px}
