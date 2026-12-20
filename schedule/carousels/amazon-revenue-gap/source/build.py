@@ -49,25 +49,41 @@ def extract_photos(tmp):
                         "-frames:v", "1", "-update", "1", tmp / f"photo{i}.png"], check=True)
 
 
-def frame(n, theme, tag, title, text, end):
+def parcel():
+    # Simple packaging marks for the sealing tape. The barcode is decorative.
+    return """
+    <div class="tape" aria-hidden="true">
+      <svg viewBox="0 0 80 80"><path d="M10 68h60M23 54V12m-12 13L23 12l12 13m22 29V12M45 25l12-13 12 13"/></svg>
+      <svg viewBox="0 0 80 80"><path d="M40 5v9M6 39C8 5 72 5 74 39 68 34 58 34 52 39 46 34 34 34 28 39 22 34 12 34 6 39ZM40 37v26a8 8 0 0 1-16 0"/></svg>
+      <svg viewBox="0 0 80 80"><path d="M40 6 9 22v36l31 16 31-16V22ZM9 22l31 16 31-16M40 38v36M25 14l31 16v15"/></svg>
+    </div><div class="label" aria-hidden="true"></div>"""
+
+
+def frame(n, tag, title, text, end):
     rail = ''.join('<i class="lit"></i>' if i <= n else '<i></i>' for i in range(1, 7))
+    logo = '<img class="amazon" alt="Amazon" src="amazon.png">'
+    header = f'<span>{tag}</span>{logo}' if n > 1 else f'{title}{logo}'
+    headline = f'<h1>{title}</h1>' if n > 1 else ''
+    credit = tag if n == 1 else rail
     return f"""<!doctype html><html dir="rtl" lang="he"><head><meta charset="utf-8">
-    <style>{CSS}</style></head><body class="s{n} {theme}">
-    <header><span>{tag}</span><span class="handle" dir="ltr">haya___data</span></header>
-    <h1>{title}</h1>
+    <style>{CSS}</style></head><body class="s{n}">
+    {parcel()}
+    <header>{header}</header>
+    {headline}
     <figure><img alt="פנדאטה" src="photo{n}.png"></figure>
     <main>{text}</main><section>{end}</section>
-    <footer>{rail}</footer></body></html>"""
+    <footer><span class="credit">{credit}</span><span class="handle" dir="ltr">@haya___data</span></footer>
+    </body></html>"""
 
 
 def slides():
-    yield frame(1, "jade", 'מתוך שאלות שדווחו על ידי מועמדים',
-        'אתם בראיון דאטה<br><span class="company">ב־<bdi>Amazon</bdi></span>',
+    yield frame(1, 'השאלה דווחה על ידי מועמדים',
+        '<span>שאלה מראיון דאטה</span>',
         """<div class="hook">לאן נעלמו<br><span>חצי מיליון</span><br>דולר?</div>
         <p>שני דוחות מראים<br>הכנסות שונות.<br>למי תאמינו?</p>""",
-        'החליקו לשאלה <bdi>←</bdi>')
+        '<span>החליקו לשאלה <bdi>←</bdi></span><div class="barcode" aria-hidden="true"></div>')
 
-    yield frame(2, "navy", 'שאלה מראיון <bdi>BI</bdi> ב־<bdi>Amazon</bdi>',
+    yield frame(2, 'ראיון לתפקיד <bdi>BI</bdi>',
         'המראיין מציג לכם<br><em>שני סכומים</em>',
         """<div class="receipt"><div>הכנסות בדשבורד</div>
         <strong dir="ltr">$10,000,000</strong>
@@ -76,7 +92,7 @@ def slides():
         <div class="delta">הפער <bdi>$500,000</bdi></div></div>""",
         'איך תגלו מה גרם לפער?<br><span>מה תבדקו קודם?</span>')
 
-    yield frame(3, "jade", 'מכאן ממשיכים בתרגיל משלנו',
+    yield frame(3, 'מכאן ממשיכים בתרגיל משלנו',
         'בשני הדוחות מופיעות<br><em>אותן 95,000 הזמנות</em>',
         """<p>שניהם מכסים את אותו חודש, מעודכנים לאותה שעה ומנכים את אותם החזרים.</p>
         <div class="ledger"><table>
@@ -88,7 +104,7 @@ def slides():
 
     parcels = ''.join(f'<tr><td>{order}</td><td>{parcel}</td><td><bdi>${value}</bdi></td></tr>'
                       for order, parcel, value in SAMPLE)
-    yield frame(4, "navy", 'בדיקה של שתי הזמנות לדוגמה',
+    yield frame(4, 'בדיקה של שתי הזמנות לדוגמה',
         'הזמנה אחת נשלחה<br><em>בשתי חבילות</em>',
         f"""<p>אחרי צירוף נתוני המשלוח,<br>כל שורה בדשבורד מייצגת<br>חבילה אחת.</p>
         <div class="ledger"><table class="parcels"><thead>
@@ -97,7 +113,7 @@ def slides():
         """כמה הכניסו שתי ההזמנות יחד?
         <div class="answers"><bdi>$100</bdi><bdi>$200</bdi><bdi>$300</bdi></div>""")
 
-    yield frame(5, "jade", 'פתרון הדוגמה',
+    yield frame(5, 'פתרון הדוגמה',
         'שתי ההזמנות הכניסו<br><em class="answer" dir="ltr">$200</em>',
         """<div class="wrong"><s dir="ltr">$300</s>
         <p>חיבור כל השורות סופר<br>את הזמנה 742 פעמיים.</p></div>
@@ -106,7 +122,7 @@ def slides():
         """סופרים פעם אחת לכל מספר הזמנה
         <div class="sum">הזמנה 742 <bdi>($100)</bdi> <b>+</b> הזמנה 815 <bdi>($100)</bdi></div>""")
 
-    yield frame(6, "navy", 'כך אפשר לענות בראיון',
+    yield frame(6, 'כך אפשר לענות בראיון',
         'איך מוכיחים שזה מסביר<br><em>את כל הפער?</em>',
         """<p>״השוויתי את הסכומים בשני הדוחות לפי מספר הזמנה.</p>
         <p>מצאתי <strong>5,000 הזמנות</strong> של <bdi>$100</bdi> שהדשבורד ספר פעמיים בגלל פיצול המשלוח.</p>
@@ -125,7 +141,7 @@ async def render(tmp):
             doc = tmp / f"s{i}.html"
             doc.write_text(source, encoding="utf8")
             await page.goto(doc.as_uri())
-            await page.evaluate("async () => {await document.fonts.ready;await document.images[0].decode()}")
+            await page.evaluate("async () => {await document.fonts.ready;await Promise.all([...document.images].map(el=>el.decode()))}")
             issues = await page.evaluate("""() => {
                 const errors = [];
                 const items = [...document.querySelectorAll('header,h1,figure,main,section,footer')];
@@ -158,5 +174,7 @@ if __name__ == "__main__":
     check_case()
     with tempfile.TemporaryDirectory() as folder:
         tmp = Path(folder)
+        for name in ("amazon.png", "kraft.jpg"):
+            shutil.copyfile(HERE / name, tmp / name)
         extract_photos(tmp)
         asyncio.run(render(tmp))
