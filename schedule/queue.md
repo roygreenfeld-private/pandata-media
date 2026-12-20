@@ -17,6 +17,7 @@ reels/databricks-in-90s/ | 29500
 ## Carousels (folder | wanted date)
 carousels/sql-interview-sites/ | 
 carousels/meta-views-drop/ | 
+carousels/amazon-second-salary/ |
 
 ## Posts (folder | wanted date)
 

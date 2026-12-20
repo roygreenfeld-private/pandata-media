@@ -1,0 +1,6 @@
+SELECT DISTINCT salary
+FROM pay
+WHERE dept = 'IT'
+  AND salary IS NOT NULL
+ORDER BY salary DESC
+LIMIT 1 OFFSET 1;
