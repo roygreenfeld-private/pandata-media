@@ -59,12 +59,12 @@ def parcel():
     </div><div class="label" aria-hidden="true"></div>"""
 
 
-def frame(n, tag, title, text, end):
+def frame(n, title, text, end):
     rail = ''.join('<i class="lit"></i>' if i <= n else '<i></i>' for i in range(1, 7))
     logo = '<img class="amazon" alt="Amazon" src="amazon.png">'
-    header = f'<span>{tag}</span>{logo}' if n > 1 else f'{title}{logo}'
+    header = logo if n > 1 else f'{title}{logo}'
     headline = f'<h1>{title}</h1>' if n > 1 else ''
-    credit = tag if n == 1 else rail
+    credit = 'השאלה דווחה על ידי מועמדים' if n == 1 else rail
     return f"""<!doctype html><html dir="rtl" lang="he"><head><meta charset="utf-8">
     <style>{CSS}</style></head><body class="s{n}">
     {parcel()}
@@ -77,13 +77,13 @@ def frame(n, tag, title, text, end):
 
 
 def slides():
-    yield frame(1, 'השאלה דווחה על ידי מועמדים',
-        '<span>שאלה מראיון דאטה</span>',
+    yield frame(1,
+        '<span>שאלה לתפקיד <bdi>Senior BI</bdi></span>',
         """<div class="hook">לאן נעלמו<br><span>חצי מיליון</span><br>דולר?</div>
         <p>שני דוחות מראים<br>הכנסות שונות.<br>למי תאמינו?</p>""",
         '<span>החליקו לשאלה <bdi>←</bdi></span><div class="barcode" aria-hidden="true"></div>')
 
-    yield frame(2, 'ראיון לתפקיד <bdi>BI</bdi>',
+    yield frame(2,
         'המראיין מציג לכם<br><em>שני סכומים</em>',
         """<div class="receipt"><div>הכנסות בדשבורד</div>
         <strong dir="ltr">$10,000,000</strong>
@@ -92,7 +92,7 @@ def slides():
         <div class="delta">הפער <bdi>$500,000</bdi></div></div>""",
         'איך תגלו מה גרם לפער?<br><span>מה תבדקו קודם?</span>')
 
-    yield frame(3, 'מכאן ממשיכים בתרגיל משלנו',
+    yield frame(3,
         'בשני הדוחות מופיעות<br><em>אותן 95,000 הזמנות</em>',
         """<p>שניהם מכסים את אותו חודש, מעודכנים לאותה שעה ומנכים את אותם החזרים.</p>
         <div class="ledger"><table>
@@ -104,7 +104,7 @@ def slides():
 
     parcels = ''.join(f'<tr><td>{order}</td><td>{parcel}</td><td><bdi>${value}</bdi></td></tr>'
                       for order, parcel, value in SAMPLE)
-    yield frame(4, 'בדיקה של שתי הזמנות לדוגמה',
+    yield frame(4,
         'הזמנה אחת נשלחה<br><em>בשתי חבילות</em>',
         f"""<p>אחרי צירוף נתוני המשלוח,<br>כל שורה בדשבורד מייצגת<br>חבילה אחת.</p>
         <div class="ledger"><table class="parcels"><thead>
@@ -113,7 +113,7 @@ def slides():
         """כמה הכניסו שתי ההזמנות יחד?
         <div class="answers"><bdi>$100</bdi><bdi>$200</bdi><bdi>$300</bdi></div>""")
 
-    yield frame(5, 'פתרון הדוגמה',
+    yield frame(5,
         'שתי ההזמנות הכניסו<br><em class="answer" dir="ltr">$200</em>',
         """<div class="wrong"><s dir="ltr">$300</s>
         <p>חיבור כל השורות סופר<br>את הזמנה 742 פעמיים.</p></div>
@@ -122,7 +122,7 @@ def slides():
         """סופרים פעם אחת לכל מספר הזמנה
         <div class="sum">הזמנה 742 <bdi>($100)</bdi> <b>+</b> הזמנה 815 <bdi>($100)</bdi></div>""")
 
-    yield frame(6, 'כך אפשר לענות בראיון',
+    yield frame(6,
         'איך מוכיחים שזה מסביר<br><em>את כל הפער?</em>',
         """<p>״השוויתי את הסכומים בשני הדוחות לפי מספר הזמנה.</p>
         <p>מצאתי <strong>5,000 הזמנות</strong> של <bdi>$100</bdi> שהדשבורד ספר פעמיים בגלל פיצול המשלוח.</p>
